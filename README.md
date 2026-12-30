@@ -1,6 +1,6 @@
-# NotiVault 1.1.0
+# NotiVault 1.1.1
 
-[**Tải APK cho Android 8 trở lên**](https://raw.githubusercontent.com/taudomite/NotiVault/main/NotiVault-3.apk)
+[**Tải APK cho Android 8 trở lên**](https://raw.githubusercontent.com/taudomite/NotiVault/main/NotiVault-4.apk)
 
 NotiVault lưu thông báo và ảnh trên điện thoại. Chạm thông báo để xem chi tiết hoặc trả lời khi ứng dụng gốc còn hỗ trợ. Một số nội dung có thể bị Android ẩn.
 
